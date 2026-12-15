@@ -7,10 +7,8 @@ import {
   BriefcaseIcon,
   DownloadIcon,
   FolderCodeIcon,
-  GraduationCapIcon,
   HouseIcon,
   LayersIcon,
-  MailIcon,
   RocketIcon,
 } from "./icons";
 
@@ -20,8 +18,6 @@ const navTabs = [
   { id: "experience", label: "Experience", icon: BriefcaseIcon },
   { id: "skills", label: "Skills", icon: LayersIcon },
   { id: "projects", label: "Projects", icon: FolderCodeIcon },
-  { id: "education", label: "Education", icon: GraduationCapIcon },
-  { id: "contact", label: "Contact", icon: MailIcon },
 ] as const;
 
 type NavbarProps = {

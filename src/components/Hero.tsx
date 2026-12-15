@@ -90,7 +90,7 @@ export function Hero({ profile, highlights, socials }: HeroProps) {
               {profile.email && (
                 <a href={`mailto:${profile.email}`} className="btn-solid">
                   <MailIcon className="h-4 w-4" />
-                  Email me
+                  Email me about a role
                 </a>
               )}
               {resume && (
