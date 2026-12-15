@@ -74,6 +74,8 @@ export type Experience = {
   /** Optional one-line summary under the role. */
   focus: string;
   logoUrl: string;
+  /** Company website, linked from the name and logo. */
+  website?: string;
   /** Short note on what the company does, e.g. "B2B & B2C OTA". */
   companyNote: string;
   current: boolean;
