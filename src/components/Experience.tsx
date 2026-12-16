@@ -64,16 +64,21 @@ function PeriodPill({ job }: { job: ExperienceEntry }) {
 
 function JobCard({ job }: { job: ExperienceEntry }) {
   const logo = resolveImageUrl(job.logoUrl || null);
+  const logoContent = logo ? (
+    <Image src={logo} alt={`${job.org} logo`} width={56} height={56} className="h-full w-full object-contain" unoptimized />
+  ) : (
+    <span className="text-xl font-extrabold text-text">{job.org.charAt(0).toUpperCase()}</span>
+  );
 
   return (
     <article className="exp-card">
-      <div className="exp-logo">
-        {logo ? (
-          <Image src={logo} alt={`${job.org} logo`} width={80} height={80} className="h-full w-full object-contain" unoptimized />
-        ) : (
-          <span className="text-2xl font-extrabold text-text">{job.org.charAt(0).toUpperCase()}</span>
-        )}
-      </div>
+      {job.website ? (
+        <a href={job.website} target="_blank" rel="noopener noreferrer" className="exp-logo" aria-label={`${job.org} website`}>
+          {logoContent}
+        </a>
+      ) : (
+        <div className="exp-logo">{logoContent}</div>
+      )}
 
       <div className="exp-divider" aria-hidden />
 
@@ -82,30 +87,39 @@ function JobCard({ job }: { job: ExperienceEntry }) {
           <h3 className="text-lg font-bold text-text sm:text-xl">{job.role}</h3>
           {job.current && <span className="exp-badge">Current</span>}
         </div>
-        <p className="mt-0.5 font-semibold text-mint">{job.org}</p>
-
-        {(job.place || job.companyNote) && (
-          <div className="mt-2.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
-            {job.place && (
+        <div className="mt-0.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
+          {job.website ? (
+            <a href={job.website} target="_blank" rel="noopener noreferrer" className="exp-org text-base">
+              {job.org}
+              <ArrowUpRightIcon className="h-3.5 w-3.5" />
+            </a>
+          ) : (
+            <span className="exp-org text-base">{job.org}</span>
+          )}
+          {job.place && (
+            <>
+              <span className="h-3.5 w-px bg-border" aria-hidden />
               <span className="inline-flex items-center gap-1.5">
                 <MapPinIcon className="h-3.5 w-3.5" />
                 {job.place}
               </span>
-            )}
-            {job.place && job.companyNote && <span className="h-3.5 w-px bg-border" aria-hidden />}
-            {job.companyNote && (
-              <span className="inline-flex items-center gap-1.5">
-                <BriefcaseIcon className="h-3.5 w-3.5" />
-                {job.companyNote}
-              </span>
-            )}
+            </>
+          )}
+        </div>
+
+        {job.companyNote && (
+          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-muted">
+            <span className="inline-flex items-center gap-1.5">
+              <BriefcaseIcon className="h-3.5 w-3.5" />
+              {job.companyNote}
+            </span>
           </div>
         )}
 
-        {job.focus && <p className="mt-3 text-sm leading-relaxed text-text/80">{job.focus}</p>}
+        {job.focus && <p className="mt-2 text-sm leading-relaxed text-muted">{job.focus}</p>}
 
         {job.highlights.length > 0 && (
-          <ul className="mt-3 space-y-1">
+          <ul className="exp-bullets mt-3">
             {job.highlights.map((point, i) => (
               <li key={i} className="exp-bullet">
                 {point}

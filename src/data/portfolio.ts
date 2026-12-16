@@ -11,15 +11,13 @@ export const profile: Profile = {
   id: 1,
   name: "Abdullah Al Noman",
   roleText: "FULL STACK DEVELOPER",
-  tagline: "Full Stack Developer",
+  tagline: "Software Engineer",
   bio: [
-    "Hello! I'm Abdullah Al Noman, a full stack developer.",
-    "I am dedicated to learning and mastering new technologies, and coding has become my true passion.",
-    "I invest a significant amount of time staying up to date with the latest trends and honing my skills. If you have an exciting project in mind, I'm all ears!",
+    "Over two years building full-stack products, most recently B2B and B2C travel platforms at an online travel agency. I take features from database and API to deployed UI with Next.js, NestJS and PostgreSQL, ship them with Docker on AWS, and keep them running in production.",
   ],
   resumeUrl: "https://drive.google.com/file/d/1xgw1fXrR0epG5nQhWfhLLqqNxEYbfbPJ/view?usp=sharing",
   avatarUrl: "/images/avatar.png",
-  location: "Dhaka, Bangladesh",
+  location: "Dhaka, Bangladesh (UTC+6)",
   stackShort: [
     "Full-Stack · PERN · MERN · Next.js · TypeScript · REST API · RBAC · PostgreSQL · MongoDB · Docker",
   ],
@@ -31,9 +29,9 @@ export const profile: Profile = {
   mediumUrl: "https://medium.com/@abdullahnoman4537",
   facebookUrl: "",
   instagramUrl: "",
-  company: "",
-  careerGoal: "",
-  availability: "",
+  company: "Ejazah",
+  careerGoal: "full-stack and DevOps roles",
+  availability: "Open to remote and hybrid roles.",
   /** Section ids to hide (see lib/sections.ts). */
   hiddenSections: [],
   /** Shown as "Last updated …" in the footer. */
@@ -41,13 +39,32 @@ export const profile: Profile = {
 };
 
 /** Achievement cards under the intro. Empty = the row is hidden. */
-export const highlights: Highlight[] = [];
+export const highlights: Highlight[] = [
+  {
+    id: 1,
+    title: "Built the B2B agent and admin portals for a travel booking platform",
+    detail: "Flight search, booking, seats, refunds and reissues on real-time APIs",
+    order: 1,
+  },
+  {
+    id: 2,
+    title: "Own features end to end, from schema to production",
+    detail: "NestJS and PostgreSQL APIs, Next.js UI, Docker on AWS",
+    order: 2,
+  },
+  {
+    id: 3,
+    title: "Shipped on both monolith and microservice architectures",
+    detail: "Across two product teams, with code reviews and documentation",
+    order: 3,
+  },
+];
 
 export const skills: Skill[] = [
-  { id: 1, name: "HTML", icon: "html5", category: "", order: 2 },
   { id: 3, name: "Tailwind CSS", icon: "tailwindcss", category: "", order: 3 },
   { id: 4, name: "Bootstrap", icon: "bootstrap", category: "", order: 4 },
-  { id: 5, name: "JavaScript", icon: "javascript", category: "", order: 5 },
+  { id: 17, name: "Go", icon: "go", category: "Languages", order: 5 },
+  { id: 18, name: "C#", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg", category: "Languages", order: 6 },
   { id: 6, name: "TypeScript", icon: "typescript", category: "", order: 6 },
   { id: 7, name: "React", icon: "react", category: "", order: 7 },
   { id: 8, name: "Next.js", icon: "nextdotjs", category: "", order: 8 },
@@ -59,6 +76,24 @@ export const skills: Skill[] = [
   { id: 14, name: "Git", icon: "git", category: "", order: 14 },
   { id: 15, name: "Figma", icon: "figma", category: "", order: 15 },
   { id: 16, name: "Postman", icon: "postman", category: "", order: 16 },
+  { id: 19, name: "Shadcn UI", icon: "shadcnui", category: "Frontend", order: 17 },
+  { id: 20, name: "TanStack Query", icon: "reactquery", category: "Frontend", order: 18 },
+  { id: 21, name: "React Hook Form", icon: "reacthookform", category: "Frontend", order: 19 },
+  { id: 22, name: "Vite", icon: "vite", category: "Frontend", order: 20 },
+  { id: 23, name: "Express", icon: "express", category: "Backend", order: 21 },
+  { id: 24, name: "REST APIs", icon: "swagger", category: "Backend", order: 22 },
+  { id: 25, name: "JWT & RBAC", icon: "jsonwebtokens", category: "Backend", order: 23 },
+  { id: 26, name: "MongoDB", icon: "mongodb", category: "Database", order: 24 },
+  { id: 27, name: "Mongoose", icon: "mongoose", category: "Database", order: 25 },
+  { id: 28, name: "Redis", icon: "redis", category: "Database", order: 26 },
+  { id: 29, name: "Docker", icon: "docker", category: "Tools & DevOps", order: 27 },
+  { id: 30, name: "AWS", icon: "https://img.icons8.com/color/48/amazon-web-services.png", category: "Tools & DevOps", order: 28 },
+  { id: 31, name: "Kubernetes", icon: "kubernetes", category: "Tools & DevOps", order: 29 },
+  { id: 32, name: "Linux", icon: "linux", category: "Tools & DevOps", order: 30 },
+  { id: 33, name: "GitHub Actions", icon: "githubactions", category: "Tools & DevOps", order: 31 },
+  { id: 34, name: "Nginx", icon: "nginx", category: "Tools & DevOps", order: 32 },
+  { id: 35, name: "GitHub", icon: "github", category: "Tools & DevOps", order: 33 },
+  { id: 36, name: "Vercel", icon: "vercel", category: "Tools & DevOps", order: 34 },
 ];
 
 export const projects: Project[] = [
@@ -109,14 +144,19 @@ export const experience: Experience[] = [
     id: 2,
     role: "Software Engineer L-1",
     org: "Ejazah Ltd",
-    place: "Uttara , Dhaka",
+    place: "Uttara, Dhaka",
     period: "Feb 2025 - Present",
-    focus:
-      "Working as a Full-Stack Software Engineer on both B2B and B2C products, contributing across the full development lifecycle. Responsible for developing scalable and user-friendly frontend features using Next.js, Redux, Shadcn UI, and TypeScript. Building and maintaining backend services and RESTful APIs with NestJS, TypeScript, and PostgreSQL. Deploying, monitoring, and maintaining applications using AWS and Docker. Actively reviewing code and improving performance, security, and long-term maintainability by following best practices and clean architecture principles.",
-    logoUrl: "",
+    focus: "Full-stack engineer on B2B and B2C products, across the full development lifecycle.",
+    logoUrl: "images/logos/ejazah.png",
+    website: "https://ejazah.com",
     companyNote: "",
     current: true,
-    highlights: [],
+    highlights: [
+      "Build scalable, user-friendly frontend features with Next.js, Redux, Shadcn UI and TypeScript.",
+      "Build and maintain backend services and RESTful APIs with NestJS, TypeScript and PostgreSQL.",
+      "Deploy, monitor and maintain applications on AWS with Docker.",
+      "Review code and improve performance, security and long-term maintainability, following clean architecture principles.",
+    ],
     technologies: [],
     links: [],
     order: 1,
@@ -126,13 +166,18 @@ export const experience: Experience[] = [
     role: "Software Engineer",
     org: "ByteSpate",
     place: "Dhaka",
-    period: "May 2024 —Jan 2025",
-    focus:
-      "Contributed to full-stack development using React, Next.js, Node.js, and TypeScript in a fast-paced team. Designed and integrated RESTful APIs, worked with monolithic and microservice architectures, and built scalable backend logic using PostgreSQL, MongoDB, and Prisma. Collaborated cross-functionally, participated in code reviews, and maintained internal documentation.",
-    logoUrl: "",
+    period: "May 2024 - Jan 2025",
+    focus: "Full-stack development in a fast-paced product team.",
+    logoUrl: "images/logos/bytespate.png",
+    website: "https://bytespate.com",
     companyNote: "",
     current: false,
-    highlights: [],
+    highlights: [
+      "Built features across the stack with React, Next.js, Node.js and TypeScript.",
+      "Designed and integrated RESTful APIs across monolithic and microservice architectures.",
+      "Built scalable backend logic with PostgreSQL, MongoDB and Prisma.",
+      "Collaborated cross-functionally, took part in code reviews and maintained internal documentation.",
+    ],
     technologies: [],
     links: [],
     order: 2,
