@@ -236,6 +236,39 @@ export const projects: Project[] = [
     badge: "",
     createdAt: "2026-08-25T19:05:46.884Z",
   },
+  {
+    id: 6,
+    title: "Linkora LinkedIn Growth Generator",
+    summary:
+      "An AI-powered web app that helps professionals draft LinkedIn posts and comments that get responses, with a post generator and a comment generator built around a LinkedIn post URL.",
+    thumbnailUrl: "/images/projects/linkora-landing.png",
+    images: [
+      "/images/projects/linkora-dashboard.png",
+      "/images/projects/linkora-sign-in.png",
+      "/images/projects/linkora-comment-generator.png",
+      "/images/projects/linkora-generated-comment.png",
+    ],
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Clerk"],
+    details: [
+      "Built the product end to end: a marketing landing page, authenticated dashboard, post generator, and comment generator.",
+      "Sign-in is handled by Clerk with Google and email options, and the interface supports light and dark themes.",
+    ],
+    keyFeatures: [
+      "Generate LinkedIn posts from a topic or a picked idea, with a target length and optional closing CTA.",
+      "Paste a LinkedIn post URL and generate a comment, with a preview of the original post.",
+      "Control comment tone, word count, hashtags, and author mentions.",
+      "Secure sign-in with Google or email.",
+    ],
+    liveUrl: "https://my-linkora.vercel.app",
+    clientRepoUrl: null,
+    serverRepoUrl: null,
+    order: 6,
+    featured: false,
+    category: "AI tool",
+    year: "2026",
+    badge: "",
+    createdAt: "2026-12-22T00:00:00.000Z",
+  },
 ];
 
 export const experience: Experience[] = [
