@@ -12,6 +12,7 @@ export const profile: Profile = {
   name: "Abdullah Al Noman",
   roleText: "FULL STACK DEVELOPER",
   tagline: "Software Engineer",
+  punchline: "I don't just ship features. I keep them running.",
   bio: [
     "Over two years building full-stack products, most recently B2B and B2C travel platforms at an online travel agency. I take features from database and API to deployed UI with Next.js, NestJS and PostgreSQL, ship them with Docker on AWS, and keep them running in production.",
   ],

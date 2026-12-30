@@ -64,8 +64,14 @@ export function Hero({ profile, highlights, socials }: HeroProps) {
             </div>
           </div>
 
+          {profile.punchline && (
+            <p className="mt-8 max-w-3xl text-2xl font-bold leading-tight tracking-tight text-text sm:text-3xl">
+              {profile.punchline}
+            </p>
+          )}
+
           {intro && (
-            <p className="mt-8 max-w-2xl text-base leading-relaxed text-muted sm:text-[1.05rem]">{intro}</p>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted sm:text-[1.05rem]">{intro}</p>
           )}
         </Reveal>
 

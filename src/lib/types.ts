@@ -3,6 +3,8 @@ export type Profile = {
   name: string;
   roleText: string;
   tagline: string;
+  /** One-line statement in the hero. Empty = hidden. */
+  punchline: string;
   bio: string[];
   resumeUrl: string;
   avatarUrl: string | null;
